@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101812">
+<title>PlayMineflaft — Alle MINEFLAFT-games</title>
+<style>
+:root{color-scheme:dark;--bg:#0b100d;--panel:#151e18;--panel2:#1b2820;--green:#73e39a;--muted:#a8b7ac;--line:#2b3b30}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% -15%,#244b32 0,transparent 48%),var(--bg);color:#f4faf5;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;min-height:100vh}
+a{color:inherit}
+.wrap{width:min(1100px,calc(100% - 36px));margin:auto}
+header{padding:24px 0 12px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-size:clamp(25px,5vw,39px);font-weight:950;letter-spacing:2px;color:var(--green);text-decoration:none;text-shadow:0 3px 24px #57d98544}
+.brand span{color:#f4faf5}
+.pill{border:1px solid #42634c;color:#c5f7d1;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:700;letter-spacing:.08em}
+.hero{text-align:center;padding:56px 0 34px}
+.hero .eyebrow{color:var(--green);font-size:12px;font-weight:800;letter-spacing:.22em}
+h1{font-size:clamp(35px,8vw,68px);line-height:1.02;margin:14px 0 12px;letter-spacing:-.045em}
+h1 em{font-style:normal;color:var(--green)}
+.hero p{color:var(--muted);font-size:clamp(15px,2.4vw,18px);max-width:570px;margin:0 auto;line-height:1.65}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:18px;padding:22px 0 48px}
+.card{background:linear-gradient(145deg,#1b2920,#111913);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 18px 45px #0005;display:flex;flex-direction:column;transition:transform .18s ease,border-color .18s ease}
+.card:hover{transform:translateY(-5px);border-color:#5a9a6a}
+.art{height:170px;position:relative;overflow:hidden;background:linear-gradient(145deg,#294b35,#15251a)}
+.art:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,#101812)}
+.art .number{position:absolute;left:18px;top:15px;font-size:12px;font-weight:900;letter-spacing:.12em;color:#e5ffeb;background:#102016bb;border:1px solid #a5e8b466;border-radius:999px;padding:6px 10px}
+.scene{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:75px;filter:drop-shadow(0 10px 12px #0008)}
+.card:nth-child(2) .art{background:linear-gradient(145deg,#284e3b,#18271d)}
+.card:nth-child(3) .art{background:linear-gradient(145deg,#31533d,#17261c)}
+.card:nth-child(4) .art{background:linear-gradient(145deg,#563b27,#182b22)}
+.cardbody{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h2{margin:0;font-size:23px;letter-spacing:-.02em}
+.card p{margin:0;color:var(--muted);line-height:1.5;font-size:14px;min-height:42px}
+.tag{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#b9e9c5;font-weight:800}
+.play{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:8px;padding:13px 16px;border-radius:12px;background:var(--green);color:#092012;text-decoration:none;font-weight:900;transition:filter .15s,transform .15s}
+.play:hover{filter:brightness(1.08);transform:scale(1.015)}
+footer{border-top:1px solid var(--line);padding:22px 0 30px;text-align:center;color:#829187;font-size:12px}
+footer strong{color:#c6e8ce}
+@media(max-width:760px){.games{grid-template-columns:1fr;max-width:480px;margin:auto}.art{height:150px}.hero{padding-top:42px}header{padding-top:18px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="#" aria-label="PlayMineflaft startpagina">PLAY<span>MINEFLAFT</span></a>
+  <div class="pill">OFFICIËLE GAMECOLLECTIE</div>
+</header>
+<main>
+<section class="hero">
+  <div class="eyebrow">ÉÉN WERELD · MEERDERE VERSIES</div>
+  <h1>KIES JOUW <em>MINEFLAFT</em></h1>
+  <p>Alle MINEFLAFT-games op één plek. Kies een versie en duik meteen de wereld in!</p>
+</section>
+<section class="games" aria-label="MINEFLAFT games">
+  <article class="card">
+    <div class="art"><div class="number">VERSIE 01</div><div class="scene" aria-hidden="true">🌱</div></div>
+    <div class="cardbody">
+      <div class="tag">De eerste wereld</div>
+      <h2>MINEFLAFT 1</h2>
+      <p>Ga terug naar het begin en speel de allereerste MINEFLAFT.</p>
+      <a class="play" href="https://jobvalentijn.github.io/Mineflaft/" target="_blank" rel="noopener">▶ Speel MINEFLAFT 1</a>
+    </div>
+  </article>
+  <article class="card">
+    <div class="art"><div class="number">VERSIE 02</div><div class="scene" aria-hidden="true">🌲</div></div>
+    <div class="cardbody">
+      <div class="tag">Een nieuwe stap</div>
+      <h2>MINEFLAFT 2</h2>
+      <p>Ontdek de tweede versie van de MINEFLAFT-wereld.</p>
+      <a class="play" href="https://jobvalentijn.github.io/Mineflaft-2/" target="_blank" rel="noopener">▶ Speel MINEFLAFT 2</a>
+    </div>
+  </article>
+  <article class="card">
+    <div class="art"><div class="number">VERSIE 03</div><div class="scene" aria-hidden="true">⚙️</div></div>
+    <div class="cardbody">
+      <div class="tag">Graphics & physics</div>
+      <h2>MINEFLAFT 3</h2>
+      <p>Speel deze eerdere versie met indrukwekkende graphics en physics.</p>
+      <a class="play" href="https://nebula-ceder-fvcw6.ship.place/" target="_blank" rel="noopener">▶ Speel MINEFLAFT 3</a>
+    </div>
+  </article>
+  <article class="card">
+    <div class="art"><div class="number">VERSIE 04</div><div class="scene" aria-hidden="true">🪲</div></div>
+    <div class="cardbody">
+      <div class="tag">Nieuwe wereld & mogelijkheden</div>
+      <h2>MINEFLAFT 4</h2>
+      <p>Speel de vierde versie van MINEFLAFT en ontdek wat er nieuw is.</p>
+      <a class="play" href="https://jobvalentijn.github.io/Mineflaft-4/" target="_blank" rel="noopener">▶ Speel MINEFLAFT 4</a>
+    </div>
+  </article>
+  <article class="card">
+    <div class="art" style="background:linear-gradient(145deg,#263d72,#15152b)"><div class="number">VERSIE 05 · NIEUWSTE</div><div class="scene" aria-hidden="true">🌌</div></div>
+    <div class="cardbody">
+      <div class="tag">De nieuwste MINEFLAFT-game</div>
+      <h2>MINEFLAFT 5</h2>
+      <p>Duik in MINEFLAFT 5: het nieuwste avontuur in de collectie.</p>
+      <a class="play" href="https://jobvalentijn.github.io/Mineflaft-5/" target="_blank" rel="noopener">▶ Speel MINEFLAFT 5</a>
+    </div>
+  </article>
+</section>
+</main>
+<footer><strong>MINEFLAFT</strong> · Alle versies op één plek.<br>MINEFLAFT 5 is de nieuwste versie.</footer>
+</div>
+</body>
+</html>
